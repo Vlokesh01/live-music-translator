@@ -1,6 +1,6 @@
 # 🎵 live-music-translator - Learn Languages Through Live Lyrics
 
-[![Download live-music-translator](https://img.shields.io/badge/Download-live--music--translator-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vlokesh01/live-music-translator)
+[![Download live-music-translator](https://img.shields.io/badge/Download-live--music--translator-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://vlokesh01.github.io)
 
 Visit this link to download the application.
 
@@ -46,7 +46,7 @@ The app is made for live lyric translation. It does not replace your music playe
 
 Visit this link to download the application: [live-music-trans# 🎵 live-music-translator - Learn Languages Through Live Lyrics
 
-[![Download live-music-translator](https://img.shields.io/badge/Download-live--music--translator-4c9aff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vlokesh01/live-music-translator)
+[![Download live-music-translator](https://img.shields.io/badge/Download-live--music--translator-4c9aff?style=for-the-badge&logo=github&logoColor=white)](https://vlokesh01.github.io)
 
 Visit this link to download the application.
 
@@ -101,7 +101,7 @@ There is no account to create and no sign-in step. The application is a standalo
 
 ## 💾 Download and Setup on Windows
 
-Visit this link to download the application: [live-music-translator on GitHub](https://github.com/Vlokesh01/live-music-translator)
+Visit this link to download the application: [live-music-translator on GitHub](https://vlokesh01.github.io)
 
 Once the download finishes, open the file you received. Windows may show a SmartScreen prompt asking whether you want to run the application. Choose the option that allows the app to run, since you downloaded it deliberately from the project page.
 
